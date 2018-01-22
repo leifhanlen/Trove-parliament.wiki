@@ -29,6 +29,7 @@ Commands as entered.
 
  $ conda update conda
  $ conda create -n trove-pressreleases
+ $ source activate trove-pressreleases
  $ git clone https://github.com/wragge/trove-parliament-pressreleases
  Cloning into 'trove-parliament-pressreleases'...
  remote: Counting objects: 8779, done.
