@@ -14,18 +14,6 @@ Commands as entered.
  $ systemctl stop mongodb
  $ mongod --version
 
-### Using Mac OS
-Using https://gist.github.com/nrollr/9f523ae17ecdbb50311980503409aeb3[mongodb]
- $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
- $ brew install git
- $ brew install mongodb
- $ brew services start mongodb
- $ mongod --version
- 
-db version v3.6.2
-git version: 489d177dbd0f0420a8ca04d39fd78d0a2c539420
-OpenSSL version: OpenSSL 1.0.2n  7 Dec 2017
-
  db version v3.2.11
  git version: 009580ad490190ba33d1c6253ebd8d91808923e4
  OpenSSL version: OpenSSL 1.0.2l  25 May 2017
@@ -34,6 +22,20 @@ OpenSSL version: OpenSSL 1.0.2n  7 Dec 2017
  build environment:
      distarch: x86_64
      target_arch: x86_64
+
+### Using Mac OS
+Using https://gist.github.com/nrollr/9f523ae17ecdbb50311980503409aeb3[mongodb]
+
+ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+ $ brew install git
+ $ brew install mongodb
+ $ brew services start mongodb
+ $ mongod --version
+ 
+ db version v3.6.2
+ git version: 489d177dbd0f0420a8ca04d39fd78d0a2c539420
+ OpenSSL version: OpenSSL 1.0.2n  7 Dec 2017
+
 
 ### common steps
 
