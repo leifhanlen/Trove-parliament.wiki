@@ -1,5 +1,6 @@
 Outline
-This project is building on the work of [Wragge](https://github.com/wragge/trove-parliament-pressreleases)
+This project is building on the work of   [https://github.com/wragge/trove-parliament-pressreleases](https://github.com/wragge/trove-parliament-pressreleases)
+
 
 ### Setting up
 Commands as entered.
@@ -22,23 +23,6 @@ Commands as entered.
  build environment:
      distarch: x86_64
      target_arch: x86_64
-
-### Using Mac OS
-Using https://gist.github.com/nrollr/9f523ae17ecdbb50311980503409aeb3[mongodb]
-
- $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
- $ brew install git
- $ brew install mongodb
- $ brew services start mongodb
- $ mongod --version
- 
- db version v3.6.2
- git version: 489d177dbd0f0420a8ca04d39fd78d0a2c539420
- OpenSSL version: OpenSSL 1.0.2n  7 Dec 2017
-
-
-### common steps
-
  $ mkdir programming
  $ cd programming/
  $ python --version
